@@ -10,7 +10,7 @@ def generate_qr_bytes(url, version=1, box_size=10, border=4):
     )
     qr.add_data(url)
     qr.make(fit=True)
-    img = qr.make_image(fill_color="#72b3c54e", back_color="white")
+    img = qr.make_image(fill_color="#20124d", back_color="#99a1af")
     bio = io.BytesIO()
     img.save(bio, format="PNG")
     bio.seek(0)
